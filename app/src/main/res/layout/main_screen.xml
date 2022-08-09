@@ -3,24 +3,24 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/main_page"
-    tools:context=".activity.mainPage">
+    android:background="@color/white"
+    tools:context=".activity.StartAnimation.MainScreen">
 
-    <TextView
-        android:id="@+id/txtC"
+    <ImageView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_centerInParent="true"
-        android:text=""
-        android:textSize="1dp"></TextView>
+        android:layout_above="@id/txt2"
+        android:layout_below="@+id/txt1"
+        android:layout_centerHorizontal="true"
+        android:src="@drawable/aibot2"></ImageView>
 
     <TextView
         android:id="@+id/txt1"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_above="@+id/txt2"
-        android:layout_centerInParent="true"
-        android:layout_marginBottom="20dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
         android:text="Welcome to ACC\n(Albukhary Computing Community)"
         android:textAlignment="center"
         android:textSize="20dp"
@@ -30,7 +30,7 @@
         android:id="@+id/txt2"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_below="@+id/txtC"
+        android:layout_above="@+id/BtnReg"
         android:layout_marginStart="20dp"
         android:layout_marginTop="10dp"
         android:layout_marginEnd="20dp"
@@ -42,14 +42,15 @@
 
     <Button
         android:id="@+id/Btnlog"
-        android:layout_width="150dp"
+        android:layout_width="170dp"
         android:layout_height="170dp"
         android:layout_alignParentRight="true"
         android:layout_alignParentBottom="true"
         android:layout_marginEnd="20dp"
-        android:layout_marginBottom="20dp"
-        android:background="@android:color/transparent"
-        android:text=""
+        android:layout_marginBottom="40dp"
+        android:background="@drawable/search_bg2"
+        android:fontFamily="@font/semibold"
+        android:text="Login"
         android:textAlignment="center"
         android:textAllCaps="false"
         android:textColor="@color/colorP2"
@@ -58,16 +59,18 @@
 
     <Button
         android:id="@+id/BtnReg"
-        android:layout_width="150dp"
+        android:layout_width="170dp"
         android:layout_height="170dp"
         android:layout_alignParentLeft="true"
         android:layout_alignParentBottom="true"
         android:layout_marginStart="20dp"
         android:layout_marginTop="40dp"
-        android:layout_marginEnd="20dp"
-        android:layout_marginBottom="20dp"
-        android:background="@android:color/transparent"
-        android:text=""
+        android:layout_marginEnd="13dp"
+        android:layout_marginBottom="40dp"
+        android:layout_toStartOf="@+id/Btnlog"
+        android:background="@drawable/search_bg2"
+        android:fontFamily="@font/semibold"
+        android:text="Sign in"
         android:textAlignment="center"
         android:textAllCaps="false"
         android:textColor="@color/colorP2"
